@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  cassandra:
+    contact-points: localhost
+    port: 9042
+    keyspace-name: telemetry
+    local-datacenter: datacenter1
+    request:
+      timeout: 5s
+
+telemetry:
+  storage:
+    read-mode: v1
+    dual-write-enabled: false
