@@ -41,8 +41,7 @@ class ThresholdEvaluatorServiceTest {
 
         when(repo.findRule("dev-001", "temp")).thenReturn(Mono.just(rule));
 
-        ThresholdEvaluatorService service = new TelemetryService(null, null, null) != null
-                ? new ThresholdEvaluatorService(repo) : null;
+        ThresholdEvaluatorService service = new ThresholdEvaluatorService(repo);
 
         StepVerifier.create(service.evaluate(normal))
                 .verifyComplete();
