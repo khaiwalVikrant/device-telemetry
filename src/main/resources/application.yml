@@ -18,5 +18,7 @@ management:
 
 telemetry:
   storage:
-    read-mode: v1
-    dual-write-enabled: false
+    read-mode: v2
+    dual-write-enabled: true
+    shard-count: 4
+    fanout-concurrency: 4
